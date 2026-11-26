@@ -6,4 +6,6 @@ I lead [Quicopt](https://quicopt.com) — a quantum-inspired optimization spin-o
 
 ### Software Packages:
   - Creator of [MFAOA.jl](https://github.com/Quicopt/MFAOA.jl), a `Julia` package that implements the [Mean-Field Approximate Optimization Algorithm](https://doi.org/10.1103/PRXQuantum.4.030335).
+  - Creator of [QAOA.jl](https://github.com/FZJ-PGI-12/QAOA.jl) a `Julia` package that implements the [Quantum Approximate Optimization Algorithm]([https://doi.org/10.1103/PRXQuantum.4.030335](https://doi.org/10.48550/arXiv.1411.4028)).
   - Co-author of [KadanoffBaym.jl](https://github.com/NonequilibriumDynamics/KadanoffBaym.jl), a state-of-the-art `Julia` package for solving Kadanoff-Baym equations.
+  - [LeanODE.jl](https://github.com/timbode/LeanODE.jl) is an experimental ODE solver package that aims at shedding all of the dependencies that come with [OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl).
